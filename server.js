@@ -974,7 +974,7 @@ app.get('/api/admin/settings', authAdmin, async (req, res) => {
     res.json({
       marquee: marquee ? marquee.value : '',
       ads: ads ? ads.value : [],
-      payment: payment ? payment.value : { upiId: 'example@upi', upiName: 'TypeCaptchaToEarn', whatsapp: '919550104511' },
+     payment: payment ? payment.value : { upiId: 'example@upi', upiName: 'TypeCaptchaToEarn', telegram: 'https://t.me/typecaptchatoearn' },
       adGate: adGate ? adGate.value : { link: '' }
     });
   } catch (err) {
